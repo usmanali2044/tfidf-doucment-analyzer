@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(python3 -m venv venv)",
+      "Bash(./venv/bin/python -m pip install --upgrade pip -q)",
+      "Bash(./venv/bin/pip install *)",
+      "Bash(./venv/bin/python -c \"import fastapi, sqlalchemy, pdfplumber, docx, pptx, pandas, sklearn; print\\('all imports OK'\\)\")",
+      "Bash(npm install *)",
+      "Bash(cat /private/tmp/claude-501/-Users-usmanali-Desktop-system-project/1ad7c7a2-f855-4724-bc8a-0684d4dc61a9/tasks/b0i7wmlkq.output 2>/dev/null; echo \"---\"; ls -la /Users/usmanali/Desktop/system/project/backend/venv/bin/python 2>/dev/null && echo \"venv exists\")",
+      "Bash(./venv/bin/python -c \"import fastapi, sqlalchemy, pdfplumber, docx, pptx, pandas, sklearn; print\\('deps OK'\\)\")",
+      "Bash(./venv/bin/python -c \"import main; print\\('app import OK'\\)\")",
+      "Bash(./venv/bin/uvicorn main:app --host 127.0.0.1 --port 8000 --log-level warning)",
+      "Bash(npm run *)",
+      "Bash(./venv/bin/python -c \"import reportlab; print\\('reportlab', reportlab.Version\\)\")",
+      "Bash(./venv/bin/python -c \"import fpdf; print\\('fpdf ok'\\)\")",
+      "Bash(./venv/bin/python -c \"import fpdf; print\\('fpdf2 ready'\\)\")",
+      "Bash(../backend/venv/bin/python generate_pdfs.py)",
+      "Bash(./venv/bin/python -c \"import main; print\\('import OK'\\)\")",
+      "Bash(rm -f /tmp/hist_test.db)",
+      "mcp__visualize__read_me",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(d[0]['text'][2000:9000]\\)\")",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); t=d[0]['text']; i=t.find\\('SVG'\\); print\\(t[9000:17000]\\)\")",
+      "Bash(echo \"EXIT:$?\")",
+      "Bash(node -e \"console.log\\('recharts', require\\('./node_modules/recharts/package.json'\\).version\\)\")",
+      "Bash(cp \"/Users/usmanali/Downloads/monitor-svgrepo-com.svg\" brand/monitor.svg)",
+      "Bash(cp \"/Users/usmanali/Downloads/laptop-svgrepo-com.svg\" brand/laptop.svg)",
+      "Bash(cp \"/Users/usmanali/Downloads/article-svgrepo-com.svg\" brand/article.svg)",
+      "Bash(cp \"/Users/usmanali/Downloads/picture-svgrepo-com.svg\" brand/picture.svg)",
+      "Bash(cp \"/Users/usmanali/Downloads/insert-table-svgrepo-com.svg\" brand/table.svg)",
+      "Bash(curl -s http://127.0.0.1:8000/api/health)",
+      "Bash(curl -s http://127.0.0.1:8000/api/groups)",
+      "Bash(curl -s http://127.0.0.1:8000/api/history)",
+      "Bash(DATABASE_URL=\"postgresql+psycopg://postgres:usman123%40@localhost:5432/doc_intel\" ./venv/bin/python -c \"import main; print\\('OK'\\)\")",
+      "Bash(./venv/bin/python -c \"import main; print\\('OK'\\)\")"
+    ]
+  }
+}

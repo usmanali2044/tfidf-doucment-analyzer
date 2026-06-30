@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+python-multipart
+pdfplumber
+python-docx
+python-pptx
+pandas
+openpyxl
+scikit-learn
+psycopg[binary]
+python-dotenv
